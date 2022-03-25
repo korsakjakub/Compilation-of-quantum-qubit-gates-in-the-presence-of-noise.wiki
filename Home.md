@@ -2,12 +2,25 @@
 
 Visibility with conic constraints:
 
+## States
 - With the following program:
 
 ![program](https://user-images.githubusercontent.com/24191597/159267494-85f60ad6-73a8-4bae-bb06-7d9081a2fedf.png)
 
 we got the visibilities and distances (in both plots colors (blue, orange, green) correspond to (mixing, optimized, conic) programs (in this example, we have depolarising noise with noise parameter = 0.99):
 
-![visibilities](https://user-images.githubusercontent.com/24191597/159267598-a479b998-8dda-46e6-99c7-d252fd538a92.png)
-![distances](https://user-images.githubusercontent.com/24191597/159267616-8551bc1b-1e11-4083-a345-7ee6a118bac1.png)
+![visibilities_states_0 99](https://user-images.githubusercontent.com/24191597/160112849-c135fa1a-9718-4789-838b-6f661bf10bd9.png)
+![distances_states_0 99](https://user-images.githubusercontent.com/24191597/160112845-dfeac9bf-d786-421a-bfdd-d7d6e4e0923d.png)
+
+
+## Unital channels
+- With the following program:
+
+![program](https://user-images.githubusercontent.com/24191597/160113202-a40e6ee0-00c6-4e06-ac92-3e3a903278fc.png)
+
+
+we got the visibilities and distances (in both plots colors (blue, orange, green) correspond to (mixing, optimized, conic) programs (in this example, we have depolarising noise with noise parameter = 0.99):
+
+![visibilities_channels_0 99](https://user-images.githubusercontent.com/24191597/160112819-70e9e14e-2deb-4381-9c51-3e5c96724a11.png)
+![distances_channels_0 99](https://user-images.githubusercontent.com/24191597/160112817-cb563b27-9b87-43af-bf4c-a1828bede290.png)
 
