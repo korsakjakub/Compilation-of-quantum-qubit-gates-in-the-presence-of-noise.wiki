@@ -24,3 +24,15 @@ we got the visibilities and distances (in both plots colors (blue, orange, green
 ![visibilities_channels_0 99](https://user-images.githubusercontent.com/24191597/160112819-70e9e14e-2deb-4381-9c51-3e5c96724a11.png)
 ![distances_channels_0 99](https://user-images.githubusercontent.com/24191597/160112817-cb563b27-9b87-43af-bf4c-a1828bede290.png)
 
+
+## Non-unital channels
+- With the following program:
+
+![program](https://user-images.githubusercontent.com/24191597/160368650-1ae35f1b-333f-443c-bb28-c5d6b3a6f64d.png)
+
+we got the visibilities and distances (in both plots colors (blue, orange, green) correspond to (mixing, optimized, conic) programs (in this example, we have amplitude damping noise with noise parameter = 0.99):
+
+
+![visibilities](https://user-images.githubusercontent.com/24191597/160370940-40aad395-cfb0-473d-9062-dc1013cc7cbd.png)
+![distances](https://user-images.githubusercontent.com/24191597/160370954-735d48ab-7731-4d24-a12f-60127376ad2c.png)
+
