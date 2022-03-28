@@ -36,3 +36,7 @@ we got the visibilities and distances (in both plots colors (blue, orange, green
 ![visibilities](https://user-images.githubusercontent.com/24191597/160370940-40aad395-cfb0-473d-9062-dc1013cc7cbd.png)
 ![distances](https://user-images.githubusercontent.com/24191597/160370954-735d48ab-7731-4d24-a12f-60127376ad2c.png)
 
+## Comments
+Visibilities are generally higher for *optimized* and *conic* programs, but that does not translate to groundbreaking improvements in terms of distances.
+For larger depths they usually stabilize at similar levels.
+Good thing to note is that we are still way better than brute-force (not shown on plots).
